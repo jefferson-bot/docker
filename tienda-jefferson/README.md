@@ -1,4 +1,4 @@
-# Tienda SENA v2
+# Tienda de Jefferson
 
 Aplicación web de tienda desarrollada para el curso **Despliegue de Aplicaciones y Servicios en Contenedores Docker** (SENA · CIES). Incluye un frontend en React, una API REST en Node.js y una base de datos MySQL para guardar los productos.
 
